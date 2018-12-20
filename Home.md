@@ -10,7 +10,8 @@ Descriptif rapide de comment fonctionne le projet :
    Quand le programme ce lance le joueur entre dans un mode de sélection ou il peut cliquer à l'écran pour interagir avec les objets ( faire apparaitre des miroirs ...) puis il clique sur démarrer pour lancer le jeu en lui même.
 Une fois le jeu lancer ces actions à l'écran ne sont plus prise en compte.
 
-    Le jeu va alors rentrer dans le coeur du programme : le Laser va alors se déplacer en fonction de la direction vers laquel il pointe (Gauche,Droite,Bas,haut).
+    Le jeu va alors rentrer dans le coeur du programme : 
+le Laser va alors se déplacer en fonction de la direction vers laquel il pointe (Gauche,Droite,Bas,haut).
 Il va tester le contenue de la Case juste devant lui pour vérifier si il peut s'y déplacer ( méthode touch() de Case).
 Ensuite si il peut s'y déplacer il doit savoir sur quelle case il doit se déplacer ( méthode posNextMove() ).
 Enfin l'Echiquier échange les 2 objets (le Laser et la Case ) et doit redessiner l'Echiquier.
